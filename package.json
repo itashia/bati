@@ -2,6 +2,23 @@
   "name": "bati",
   "version": "0.1.0",
   "description": "The terminal-native toolkit for API types, code formatting, class maps and AI context",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itashia/bati.git"
+  },
+  "homepage": "https://github.com/itashia/bati#readme",
+  "bugs": {
+    "url": "https://github.com/itashia/bati/issues"
+  },
+  "keywords": [
+    "cli",
+    "code-analysis",
+    "repository-map",
+    "openapi",
+    "mcp",
+    "typescript",
+    "php"
+  ],
   "type": "module",
   "bin": {
     "bati": "dist/cli.js"
@@ -17,7 +34,7 @@
     "dev": "tsc -w",
     "start": "node dist/cli.js",
     "test": "vitest run",
-    "bundle": "npx --yes tsup@8.5.1 --config tsup.config.mjs && tsc --emitDeclarationOnly --declaration && chmod +x dist/cli.js",
+    "bundle": "npx --yes --package=tsup@8.5.1 --package=typescript@5.5.4 tsup --config tsup.config.mjs && tsc --emitDeclarationOnly --declaration && chmod +x dist/cli.js",
     "changeset": "npx --yes --package=@changesets/cli@2.29.8 changeset",
     "release": "npm run bundle && npm run changeset -- publish",
     "version-packages": "npm run changeset -- version && npm install --package-lock-only --ignore-scripts --no-audit --no-fund"
