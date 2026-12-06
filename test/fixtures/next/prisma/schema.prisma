@@ -1,0 +1,11 @@
+model User {
+  id Int @id
+  posts Post[]
+  @@map("users")
+}
+
+model Post {
+  id Int @id
+  userId Int @map("user_id")
+  user User @relation(fields: [userId], references: [id])
+}

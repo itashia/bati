@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">bati</title>
+  <desc id="desc">A bright green terminal cursor framed by a map of connected code modules.</desc>
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b8ff6a"/>
+      <stop offset="1" stop-color="#62e6c6"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202b35"/>
+      <stop offset="1" stop-color="#111820"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="224" height="224" rx="54" fill="#101820"/>
+  <rect x="9" y="9" width="222" height="222" rx="53" fill="none" stroke="#34434e" stroke-width="2"/>
+  <path d="M75 76h-9a9 9 0 0 0-9 9v20m0 30v20a9 9 0 0 0 9 9h9m90-88h9a9 9 0 0 1 9 9v20m0 30v20a9 9 0 0 1-9 9h-9" fill="none" stroke="#52636d" stroke-width="5" stroke-linecap="round"/>
+  <rect x="30" y="91" width="39" height="32" rx="10" fill="url(#panel)" stroke="#62e6c6" stroke-width="3"/>
+  <rect x="171" y="91" width="39" height="32" rx="10" fill="url(#panel)" stroke="#62e6c6" stroke-width="3"/>
+  <rect x="30" y="135" width="39" height="32" rx="10" fill="url(#panel)" stroke="#b8ff6a" stroke-width="3"/>
+  <rect x="171" y="135" width="39" height="32" rx="10" fill="url(#panel)" stroke="#b8ff6a" stroke-width="3"/>
+  <path d="M42 107h15m-15 44h15m126-44h-15m15 44h-15" stroke="#d5e0e3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M89 68h62a12 12 0 0 1 12 12v80a12 12 0 0 1-12 12H89a12 12 0 0 1-12-12V80a12 12 0 0 1 12-12Z" fill="url(#panel)" stroke="#44545e" stroke-width="3"/>
+  <path d="m102 105 17 15-17 15" fill="none" stroke="url(#glow)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M130 137h17" stroke="#b8ff6a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="120" cy="47" r="4" fill="#b8ff6a"/>
+</svg>
