@@ -1,6 +1,6 @@
 {
   "name": "bati",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "The terminal-native toolkit for API types, code formatting, class maps and AI context",
   "repository": {
     "type": "git",
