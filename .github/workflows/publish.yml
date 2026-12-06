@@ -26,8 +26,6 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm test
-      - name: Set npm provenance repository
-        run: npm pkg set "repository.url=git+${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git"
       - uses: changesets/action@v1
         with:
           version: npm run version-packages
