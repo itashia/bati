@@ -1,5 +1,1 @@
-blank_issues_enabled: false
-contact_links:
-  - name: Questions and ideas
-    url: https://github.com/itashia/bati/discussions
-    about: Ask a question or start an open-ended conversation.
+blank_issues_enabled: true
